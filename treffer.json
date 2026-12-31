@@ -36,8 +36,8 @@
    "bild": "https://maps.polyestate.de/web/media/104/1875-28-M-1.jpg",
    "id": "a84f8208d616335c",
    "gefunden_am": "2026-12-22T23:01:11+01:00",
-   "geprueft_am": "2026-12-31T16:01:57+01:00",
-   "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Fragt nach dem Grundriss und ob alle drei Zimmer abgeschlossen sind. Außerdem liegt sie am Stadtrand in Gremmendorf, rund 18 Minuten mit dem Rad zum Schloss."
+   "geprueft_am": "2026-12-31T16:29:02+01:00",
+   "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Laut Grundriss sind alle drei Zimmer einzeln vom Flur erreichbar, das würde also gehen. Außerdem Stadtrand in Gremmendorf, rund 18 Minuten mit dem Rad zum Schloss. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
    "url": "https://www.immobilienscout24.de/expose/173443605",
@@ -607,17 +607,18 @@
    "viertel": "Innenstadt (Staufenstraße 48, 48145)",
    "zimmer": 4,
    "qm": 85.33,
-   "warm": 1177,
-   "warm_geschaetzt": false,
+   "warm": 1329,
+   "warm_geschaetzt": true,
    "frei_ab": "03.03.2027",
    "rad_min": 10,
    "score": "A",
-   "grund": "Innenstadt (PLZ 48145), 4 Zimmer, 85 m², 1.177 € warm, frei ab 03.03.2027 – passt zum Einzugsfenster.",
+   "grund": "Innenstadt, 4 Zimmer, 85 m², Balkon, frei ab 03.03.2027. Laut Grundriss drei Schlafzimmer plus Wohnzimmer, alle vom Flur aus erreichbar.",
    "warnung": "",
    "bild": "https://maps.polyestate.de/web/media/104/1743-3-M-1.jpg",
    "id": "e19974fdb28bb62d",
    "gefunden_am": "2026-12-31T15:15:42+01:00",
-   "geprueft_am": "2026-12-31T16:01:57+01:00"
+   "geprueft_am": "2026-12-31T16:29:02+01:00",
+   "haken": "Heizkosten sind nicht dabei: Die LEG nennt 1.176,50 €, das Gas fürs Heizen kommt dazu (grob geschätzt 150 € im Monat, der Energieausweis ist mit Klasse F eher schlecht). Fragt nach den echten Heizkosten. Ein Schlafzimmer ist deutlich kleiner als die anderen. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
    "url": "https://www.immowelt.de/expose/f34a2bbb-889a-478c-8bb3-6e23a9ffb0d6",
@@ -892,13 +893,13 @@
    "frei_ab": "12.02.2027",
    "rad_min": 17,
    "score": "B",
-   "grund": "4 Zimmer, 91 m², 1.323 € warm, frei ab 12.02.2027.",
+   "grund": "4 Zimmer plus Essbereich, 91 m², Gäste-WC, 1.323 € warm mit Heizung, frei ab 12.02.2027. Alle drei Schlafzimmer gehen vom Flur ab.",
    "warnung": "",
    "bild": "https://maps.polyestate.de/web/media/104/307-9-M-1.jpg",
    "id": "4467adfb3e7bb443",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T16:01:57+01:00",
-   "haken": "Liegt am Stadtrand in Süd-Ost, rund 17 Minuten mit dem Rad zum Schloss. Ihr wolltet höchstens 15."
+   "geprueft_am": "2026-12-31T16:29:02+01:00",
+   "haken": "Liegt am Stadtrand in Süd-Ost, rund 17 Minuten mit dem Rad zum Schloss. Ihr wolltet höchstens 15. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
    "url": "https://www.immowelt.de/expose/4355a1f5-1475-4156-bab5-8582135e42ec",
@@ -1175,5 +1176,5 @@
    "gefunden_am": "2026-12-31T16:01:55+01:00"
   }
  ],
- "aktualisiert": "2026-12-31T16:02:01+01:00"
+ "aktualisiert": "2026-12-31T16:29:02+01:00"
 }
