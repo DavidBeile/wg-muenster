@@ -36,7 +36,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/1875-28-M-1.jpg",
    "id": "a84f8208d616335c",
    "gefunden_am": "2026-12-22T23:01:11+01:00",
-   "geprueft_am": "2026-12-31T15:57:10+01:00"
+   "geprueft_am": "2026-12-31T16:01:57+01:00"
   },
   {
    "url": "https://www.immobilienscout24.de/expose/173443605",
@@ -615,7 +615,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/1743-3-M-1.jpg",
    "id": "e19974fdb28bb62d",
    "gefunden_am": "2026-12-31T15:15:42+01:00",
-   "geprueft_am": "2026-12-31T15:57:10+01:00"
+   "geprueft_am": "2026-12-31T16:01:57+01:00"
   },
   {
    "url": "https://www.immowelt.de/expose/f34a2bbb-889a-478c-8bb3-6e23a9ffb0d6",
@@ -892,7 +892,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/307-9-M-1.jpg",
    "id": "4467adfb3e7bb443",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T15:57:10+01:00"
+   "geprueft_am": "2026-12-31T16:01:57+01:00"
   },
   {
    "url": "https://www.immowelt.de/expose/4355a1f5-1475-4156-bab5-8582135e42ec",
@@ -947,7 +947,7 @@
    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f10837c1-442f-4787-89cf-75f400ada47a?rule=$_59.AUTO",
    "id": "b732fc065c02a8c4",
    "gefunden_am": "2026-12-31T15:57:07+01:00",
-   "geprueft_am": "2026-12-31T15:57:11+01:00"
+   "geprueft_am": "2026-12-31T16:01:59+01:00"
   },
   {
    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-3-zimmer-souterrainwohnung-in-muenster-gremmendorf-ab-sofort/3612111543-203-16772",
@@ -1091,7 +1091,8 @@
    "warnung": "",
    "bild": "https://www.nadann.de/media/images/kleinanzeigen/854502/7f434b41-ae0b-4568-b018-c0bf019c83a2-1.jpg.web.jpg",
    "id": "04c53b91abc2d6e5",
-   "gefunden_am": "2026-12-31T16:01:55+01:00"
+   "gefunden_am": "2026-12-31T16:01:55+01:00",
+   "geprueft_am": "2026-12-31T16:02:01+01:00"
   },
   {
    "url": "https://www.nadann.de/rubriken/kleinanzeigen/einzelansicht/?uid=854494",
@@ -1166,5 +1167,5 @@
    "gefunden_am": "2026-12-31T16:01:55+01:00"
   }
  ],
- "aktualisiert": "2026-12-31T16:01:55+01:00"
+ "aktualisiert": "2026-12-31T16:02:01+01:00"
 }
