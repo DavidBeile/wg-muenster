@@ -257,6 +257,9 @@ footer { color: var(--muted); font-size: 13px; display: grid; gap: 4px; }
     fact("Frei ab", t.frei_ab || "?");
     fact("Rad zum Schloss", t.rad_min != null ? "~" + t.rad_min + " min" : "?");
     c.append(f);
+    if (sc !== "X") c.append(el("p", "why", t.geprueft_am
+      ? "✓ Online geprüft am " + new Date(t.geprueft_am).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" })
+      : "Noch nicht geprüft, ob das Angebot online ist"));
     if (t.warnung) c.append(el("p", "warnung", "Achtung: " + t.warnung));
     if (t.grund) c.append(el("p", "why", t.grund));
     if (t.url && /^https:\/\//.test(t.url)) {
