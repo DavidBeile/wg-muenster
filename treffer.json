@@ -31,12 +31,13 @@
    "frei_ab": "15.02.2027",
    "rad_min": 18,
    "score": "B",
-   "grund": "Nur 3 Zimmer: passt nur ohne Wohnzimmer, Grundriss prüfen. Münster Süd-Ost (48167, Gremmendorf) ist Grenzlage; Termin 15.02.2027 passt, 1.080 € warm.",
+   "grund": "1.080 € warm, 71 m², frei ab 15.02.2027 passt.",
    "warnung": "",
    "bild": "https://maps.polyestate.de/web/media/104/1875-28-M-1.jpg",
    "id": "a84f8208d616335c",
    "gefunden_am": "2026-12-22T23:01:11+01:00",
-   "geprueft_am": "2026-12-31T16:01:57+01:00"
+   "geprueft_am": "2026-12-31T16:01:57+01:00",
+   "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Fragt nach dem Grundriss und ob alle drei Zimmer abgeschlossen sind. Außerdem liegt sie am Stadtrand in Gremmendorf, rund 18 Minuten mit dem Rad zum Schloss."
   },
   {
    "url": "https://www.immobilienscout24.de/expose/173443605",
@@ -500,12 +501,13 @@
    "frei_ab": "01.01.2027",
    "rad_min": 12,
    "score": "B",
-   "grund": "Geist, 4 Zimmer, 101 m², Garten, 1.159 € warm. Haken: schon ab 01.01.2027 frei, nach späterem Einzug fragen. Miete ist günstig, vor Ort prüfen.",
+   "grund": "4 Zimmer, 101 m², Garten, 1.159 € warm. Der Preis ist günstig, deshalb vor Ort genau anschauen.",
    "warnung": "",
    "bild": "https://pictures.immobilienscout24.de/listings/cdf3791c-34b9-40dc-a446-f461728dc2b6-1902557857.jpg/ORIG/legacy_thumbnail/640x481/format/jpg/quality/50",
    "id": "3ecc8019b9442146",
    "gefunden_am": "2026-12-31T15:15:42+01:00",
-   "geprueft_am": "2026-12-31T15:34:03+01:00"
+   "geprueft_am": "2026-12-31T15:34:03+01:00",
+   "haken": "Die Wohnung ist schon ab 01.01.2027 frei, ihr wollt erst ab März einziehen. Entweder zahlt ihr zwei Monate Miete für eine leere Wohnung oder ihr fragt, ob ein späterer Start geht."
   },
   {
    "url": "https://www.immobilienscout24.de/expose/400389835",
@@ -634,7 +636,8 @@
    "bild": "https://mms.immowelt.de/7/1/8/d/718da979-68d9-46f8-a93a-c731c881015e.jpg",
    "id": "132b920febd932c1",
    "gefunden_am": "2026-12-31T15:15:42+01:00",
-   "geprueft_am": "2026-12-31T15:34:03+01:00"
+   "geprueft_am": "2026-12-31T15:34:03+01:00",
+   "haken": "Der Vertrag endet fest am 31.08.2029 und läuft mindestens 31 Monate, ihr kommt vorher also nicht einfach raus. Das Gas fürs Heizen zahlt ihr zusätzlich zu den 1.500 €."
   },
   {
    "url": "https://www.immowelt.de/expose/cae40f67-208f-4a37-8398-bf6b6c61b43e",
@@ -720,12 +723,13 @@
    "frei_ab": null,
    "rad_min": 7,
    "score": "B",
-   "grund": "Nur 3 Zimmer: passt nur ohne Wohnzimmer, Grundriss prüfen. Kreuzviertel, 70 m², 1.100 € zzgl. Nebenkosten.",
+   "grund": "Kreuzviertel, 70 m², Balkon, etwa 7 Minuten mit dem Rad zum Schloss.",
    "warnung": "1.100 € sind laut Inserat ohne Nebenkosten, echte Warmmiete erfragen.",
    "bild": "https://pictures.immobilienscout24.de/listings/a2579896-b201-4e40-a182-86833d47afcf-4007136766.jpg/ORIG/legacy_thumbnail/640x481/format/jpg/quality/50",
    "id": "816b2642ef9a1e01",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T15:34:03+01:00"
+   "geprueft_am": "2026-12-31T15:34:03+01:00",
+   "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Fragt nach dem Grundriss und ob alle drei Zimmer abgeschlossen sind. Die 1.100 € sind außerdem ohne Nebenkosten, die echte Miete liegt also höher. Das Einzugsdatum fehlt auch."
   },
   {
    "url": "https://www.immobilienscout24.de/expose/400523660",
@@ -763,7 +767,8 @@
    "bild": "https://pictures.immobilienscout24.de/listings/1366b888-7dfb-4752-afb3-5541e5b05cee-1930073045.png/ORIG/legacy_thumbnail/640x481/format/jpg/quality/50",
    "id": "56734f3f9b0972bc",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T15:34:03+01:00"
+   "geprueft_am": "2026-12-31T15:34:03+01:00",
+   "haken": "Es gibt kein extra Wohnzimmer, das größte Zimmer (22 m²) ist im Inserat als Wohnzimmer gedacht. Küche und Bad sind laut Inserat eher klein."
   },
   {
    "url": "https://www.immobilienscout24.de/expose/400726987",
@@ -887,12 +892,13 @@
    "frei_ab": "12.02.2027",
    "rad_min": 17,
    "score": "B",
-   "grund": "Süd-Ost (Gremmendorf) ist Grenzlage; sonst 4 Zimmer, 91 m², 1.323 € warm, frei ab 12.02.2027.",
+   "grund": "4 Zimmer, 91 m², 1.323 € warm, frei ab 12.02.2027.",
    "warnung": "",
    "bild": "https://maps.polyestate.de/web/media/104/307-9-M-1.jpg",
    "id": "4467adfb3e7bb443",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T16:01:57+01:00"
+   "geprueft_am": "2026-12-31T16:01:57+01:00",
+   "haken": "Liegt am Stadtrand in Süd-Ost, rund 17 Minuten mit dem Rad zum Schloss. Ihr wolltet höchstens 15."
   },
   {
    "url": "https://www.immowelt.de/expose/4355a1f5-1475-4156-bab5-8582135e42ec",
@@ -942,12 +948,13 @@
    "frei_ab": "März 2027",
    "rad_min": 12,
    "score": "B",
-   "grund": "nur 3 Zimmer, kein Wohnzimmer möglich; Grundriss prüfen. Strom/Gas separat über Stadtwerke.",
+   "grund": "73 m², Balkon, Warendorfer Straße 146, frei ab März 2027.",
    "warnung": "",
    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f10837c1-442f-4787-89cf-75f400ada47a?rule=$_59.AUTO",
    "id": "b732fc065c02a8c4",
    "gefunden_am": "2026-12-31T15:57:07+01:00",
-   "geprueft_am": "2026-12-31T16:01:59+01:00"
+   "geprueft_am": "2026-12-31T16:01:59+01:00",
+   "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Fragt nach dem Grundriss und ob alle drei Zimmer abgeschlossen sind. Strom und Gas kommen zu den 1.350 € noch dazu, ihr schließt sie selbst bei den Stadtwerken ab."
   },
   {
    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-3-zimmer-souterrainwohnung-in-muenster-gremmendorf-ab-sofort/3612111543-203-16772",
@@ -1087,12 +1094,13 @@
    "frei_ab": "01.03.2027",
    "rad_min": 8,
    "score": "B",
-   "grund": "Komplette neue WG, alle 3 Zimmer frei ab 01.03.2027; Haken: Zimmer werden einzeln vermietet (Einzelmietverträge, 1.500 €/1.500 €/1.400 € Kaution), Gemeinschaftsräume unklar, Summe 1.685 € über 1.650 €.",
+   "grund": "Neue 3er-WG, alle drei Zimmer (25, 21 und 17 m²) frei ab 01.03.2027: 635, 535 und 515 €.",
    "warnung": "",
    "bild": "https://www.nadann.de/media/images/kleinanzeigen/854502/7f434b41-ae0b-4568-b018-c0bf019c83a2-1.jpg.web.jpg",
    "id": "04c53b91abc2d6e5",
    "gefunden_am": "2026-12-31T16:01:55+01:00",
-   "geprueft_am": "2026-12-31T16:02:01+01:00"
+   "geprueft_am": "2026-12-31T16:02:01+01:00",
+   "haken": "Die drei Zimmer werden einzeln vermietet. Jeder hätte also vermutlich einen eigenen Vertrag, und der Vermieter könnte ein Zimmer auch an Fremde geben. Fragt, ob ihr alle drei zusammen bekommt, ob es ein Wohnzimmer gibt und ob Heizung und Strom drin sind. Mit 1.685 € liegt sie etwas über den üblichen 1.650 €."
   },
   {
    "url": "https://www.nadann.de/rubriken/kleinanzeigen/einzelansicht/?uid=854494",
