@@ -36,7 +36,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/1875-28-M-1.jpg",
    "id": "a84f8208d616335c",
    "gefunden_am": "2026-12-22T23:01:11+01:00",
-   "geprueft_am": "2026-12-31T17:11:00+01:00",
+   "geprueft_am": "2027-01-02T17:10:06+01:00",
    "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Laut Grundriss sind alle drei Zimmer einzeln vom Flur erreichbar, das würde also gehen. Außerdem Stadtrand in Gremmendorf, rund 18 Minuten mit dem Rad zum Schloss. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
@@ -617,7 +617,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/1743-3-M-1.jpg",
    "id": "e19974fdb28bb62d",
    "gefunden_am": "2026-12-31T15:15:42+01:00",
-   "geprueft_am": "2026-12-31T17:11:00+01:00",
+   "geprueft_am": "2027-01-02T17:10:06+01:00",
    "haken": "Heizkosten sind nicht dabei: Die LEG nennt 1.176,50 €, das Gas fürs Heizen kommt dazu (grob geschätzt 150 € im Monat, der Energieausweis ist mit Klasse F eher schlecht). Fragt nach den echten Heizkosten. Ein Schlafzimmer ist deutlich kleiner als die anderen. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
@@ -898,7 +898,7 @@
    "bild": "https://maps.polyestate.de/web/media/104/307-9-M-1.jpg",
    "id": "4467adfb3e7bb443",
    "gefunden_am": "2026-12-31T15:17:21+01:00",
-   "geprueft_am": "2026-12-31T17:11:00+01:00",
+   "geprueft_am": "2027-01-02T17:10:06+01:00",
    "haken": "Liegt am Stadtrand in Süd-Ost, rund 17 Minuten mit dem Rad zum Schloss. Ihr wolltet höchstens 15. Im Inserat gibt es nur ein Außenfoto und den Grundriss, keine Innenfotos. Den Zustand seht ihr erst bei der Besichtigung."
   },
   {
@@ -954,7 +954,7 @@
    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f10837c1-442f-4787-89cf-75f400ada47a?rule=$_59.AUTO",
    "id": "b732fc065c02a8c4",
    "gefunden_am": "2026-12-31T15:57:07+01:00",
-   "geprueft_am": "2026-12-31T17:11:03+01:00",
+   "geprueft_am": "2027-01-02T17:10:09+01:00",
    "haken": "Nur 3 Zimmer: Wenn jeder ein eigenes Schlafzimmer hat, bleibt kein Wohnzimmer. Fragt nach dem Grundriss und ob alle drei Zimmer abgeschlossen sind. Strom und Gas kommen zu den 1.350 € noch dazu, ihr schließt sie selbst bei den Stadtwerken ab."
   },
   {
@@ -1100,7 +1100,7 @@
    "bild": "https://www.nadann.de/media/images/kleinanzeigen/854502/7f434b41-ae0b-4568-b018-c0bf019c83a2-1.jpg.web.jpg",
    "id": "04c53b91abc2d6e5",
    "gefunden_am": "2026-12-31T16:01:55+01:00",
-   "geprueft_am": "2026-12-31T17:12:36+01:00",
+   "geprueft_am": "2027-01-02T17:10:11+01:00",
    "haken": "Die drei Zimmer werden einzeln vermietet. Jeder hätte also vermutlich einen eigenen Vertrag, und der Vermieter könnte ein Zimmer auch an Fremde geben. Fragt, ob ihr alle drei zusammen bekommt, ob es ein Wohnzimmer gibt und ob Heizung und Strom drin sind. Mit 1.685 € liegt sie etwas über den üblichen 1.650 €."
   },
   {
@@ -1515,7 +1515,8 @@
    "warnung": "",
    "bild": "https://www.nadann.de/media/images/kleinanzeigen/854714/2019.04.26JSW45VermietungSpbKopie-1.jpg.web.jpg",
    "id": "6a228196826caa01",
-   "gefunden_am": "2027-01-02T17:10:03+01:00"
+   "gefunden_am": "2027-01-02T17:10:03+01:00",
+   "geprueft_am": "2027-01-02T17:10:11+01:00"
   },
   {
    "url": "https://www.immobilienscout24.de/expose/400807646",
@@ -1670,5 +1671,5 @@
    "gefunden_am": "2027-01-02T17:10:03+01:00"
   }
  ],
- "aktualisiert": "2027-01-02T17:10:04+01:00"
+ "aktualisiert": "2027-01-02T17:10:11+01:00"
 }
